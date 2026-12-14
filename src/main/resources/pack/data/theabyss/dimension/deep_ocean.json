@@ -1,0 +1,11 @@
+{
+  "type": "theabyss:deep_ocean",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "theabyss:deep_ocean",
+    "biome_source": {
+      "type": "minecraft:fixed",
+      "biome": "theabyss:abyss_ocean"
+    }
+  }
+}

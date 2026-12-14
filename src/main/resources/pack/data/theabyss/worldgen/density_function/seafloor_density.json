@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:add",
+  "argument1": {
+    "type": "minecraft:y_clamped_gradient",
+    "from_value": 1.0,
+    "from_y": -320,
+    "to_value": -1.0,
+    "to_y": -260
+  },
+  "argument2": {
+    "type": "minecraft:add",
+    "argument1": {
+      "type": "minecraft:mul",
+      "argument1": 0.72,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "theabyss:seafloor_contour",
+        "xz_scale": 0.045,
+        "y_scale": 0.0
+      }
+    },
+    "argument2": {
+      "type": "minecraft:mul",
+      "argument1": 0.2,
+      "argument2": {
+        "type": "minecraft:noise",
+        "noise": "theabyss:seafloor_detail",
+        "xz_scale": 0.11,
+        "y_scale": 0.0
+      }
+    }
+  }
+}

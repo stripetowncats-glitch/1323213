@@ -1,0 +1,8 @@
+name: TheAbyss
+version: '1.0.1'
+main: com.theabyss.TheAbyssPlugin
+bootstrapper: com.theabyss.AbyssBootstrap
+api-version: '1.21.11'
+description: A deep-ocean adventure with a custom dimension, diving gear, research stations, and abyssal creatures.
+authors:
+  - OpenAI
